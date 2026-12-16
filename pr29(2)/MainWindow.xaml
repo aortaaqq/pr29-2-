@@ -1,0 +1,20 @@
+﻿<Window x:Class="pr29_2_.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:pr29_2_"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="480" Width="800">
+	<StackPanel Background="LightGray">
+		<TextBlock Text="Убийство в имении Тюдоров" FontSize="22" HorizontalAlignment="Center" Margin="10"/>
+
+		<Image x:Name="myImg" Height="280" Width="400" Stretch="Uniform" Margin="10"/>
+
+		<Button Content="Открыть" Width="180" Margin="5" Click="Open_Click"/>
+
+		<Button Content="Скрытое изображение" Width="180" Margin="5"  Click="Edit_Click"/>
+
+		<Button Content="Сохранить" Width="180" Margin="5" Click="Save_Click"/>
+	</StackPanel>
+</Window>
